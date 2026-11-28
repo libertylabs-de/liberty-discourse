@@ -428,12 +428,11 @@ html {
   background-image:
     url($banner-bg),
     linear-gradient(
-      180deg,
-      var(--quaternary) 0%,
-      var(--quaternary-low) 600px,
-      var(--primary-100) 50%,
-      var(--primary-100) 100%
-    );
+      175deg, 
+      var(--quaternary) 0vh, 
+      var(--quaternary-low) 30vh, 
+      var(--quaternary-low) 100vh
+    )
 
   background-repeat: no-repeat, no-repeat;
   background-position: center top, center top;
