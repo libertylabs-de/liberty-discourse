@@ -439,15 +439,6 @@ html {
   background-size: contain, 100% 100%;
   }
   
-  body.categories-list.navigation-categories {
-  background: linear-gradient(
-      175deg, 
-      var(--quaternary) 0vh, 
-      var(--quaternary-low) 30vh, 
-      var(--quaternary-low) 100vh
-    );
-  }
-  
 }
 
 html body #main-outlet {
