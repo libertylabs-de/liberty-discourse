@@ -282,13 +282,15 @@ body.hide-navigation-container {
   .upcoming-events-list__footer {
     text-align: center;
     margin-top: var(--space-3);
+    font-size: var(--font-0)
   }
 
+  
   .upcoming-events-list__view-all {
     display: inline-flex;
     align-items: center;
     gap: 0.35em;
-    font-weight: 500;
+    font-weight: 700;
     color: var(--tertiary);
     text-decoration: none;
     transition: color 0.2s ease;
