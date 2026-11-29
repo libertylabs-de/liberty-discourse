@@ -57,8 +57,9 @@
   margin: 30px 0 50px;
   padding: 20px
 }
-
-
+html.has-full-page-chat body {
+  height: auto; 
+}
 .custom-category-boxes {
   z-index: 99 !important;
 }
